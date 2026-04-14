@@ -1,0 +1,182 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+:root{
+--yellow:#f9d806;
+--light-yellow:#ffee80;
+--black:#130f40;
+--light-color:#666;
+--border:.1rem solid rgba(0,0,0,.1);
+--box-shadow:0 .5rem 1rem rgba(0,0,0,.1);
+}
+*{
+font-family:'Poppins', sans-serif;
+margin:0;
+padding:0;
+box-sizing:border-box;
+text-decoration:none;
+transition:.2s;
+}
+html{
+font-size:62.5%;
+}
+body{
+padding-top:80px;
+}
+/* HEADER */
+.header{
+position:fixed;
+top:0; left:0; right:0;
+background:#fff;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:2rem 9%;
+box-shadow:var(--box-shadow);
+z-index:1000;
+}
+.logo{
+font-size:2.5rem;
+font-weight:bold;
+}
+.logo span{
+color:var(--yellow);
+}
+.navbar a{
+margin:0 1rem;
+font-size:1.7rem;
+color:var(--black);
+}
+.navbar a:hover{
+color:var(--yellow);
+}
+#menu-btn{
+font-size:2.5rem;
+cursor:pointer;
+display:none;
+}
+/* BUTTON */
+.btn{
+background:var(--light-yellow);
+padding:.8rem 2rem;
+border-radius:.5rem;
+cursor:pointer;
+font-size:1.6rem;
+border:none;
+}
+.btn:hover{
+background:var(--yellow);
+}
+/* LOGIN FORM */
+.login-form-container{
+position:fixed;
+top:0; left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,.5);
+display:flex;
+align-items:center;
+justify-content:center;
+z-index:1000;
+opacity:0;
+visibility:hidden;
+}
+.login-form-container.active{
+opacity:1;
+visibility:visible;
+}
+.login-form-container form{
+background:#fff;
+padding:3rem 2rem;
+width:35rem;
+border-radius:1rem;
+text-align:center;
+box-shadow:0 1rem 2rem rgba(0,0,0,.2);
+position:relative;
+transform: scale(0.7);
+transition: 0.3s;
+}
+.login-form-container.active form{
+transform: scale(1);
+}
+.login-form-container form h3{
+font-size:2.8rem;
+margin-bottom:2rem;
+}
+.login-form-container .box{
+width:100%;
+margin:1rem 0;
+padding:1.2rem;
+border:1px solid #ddd;
+border-radius:.5rem;
+font-size:1.5rem;
+}
+.login-form-container form p{
+padding:1rem 0;
+font-size:1.4rem;
+color:#666;
+}
+.login-form-container form p a{
+color:var(--yellow);
+text-decoration:underline;
+}
+/* زر X */
+#close-login-form{
+position:absolute;
+top:2rem;
+right:2rem;
+font-size:2.5rem;
+color:#333;
+cursor:pointer;
+}
+/* buttons */
+.login-form-container .buttons{
+display:flex;
+gap:1rem;
+margin-top:1rem;
+}
+.login-form-container .buttons .btn{
+flex:1;
+background:#eee;
+}
+/* HOME */
+.home{
+padding:10rem;
+text-align:center;
+overflow:hidden;
+}
+.home h1{
+font-size:7.5vw;
+text-transform:uppercase;
+color:var(--black);
+}
+.home img{
+width: 80%;
+max-width:900px;
+margin:2rem auto;
+display:block;
+}
+/* PARALLAX */
+.home-parallax{
+transition: transform 0.2s linear;
+}
+/* RESPONSIVE */
+@media(max-width:768px){
+#menu-btn{
+display:block;
+}
+.navbar{
+position:absolute;
+top:100%;
+left:0;
+right:0;
+background:#fff;
+display:none;
+flex-direction:column;
+}
+.navbar.active{
+display:flex;
+}
+.navbar a{
+margin:2rem;
+font-size:2rem;
+}
+}

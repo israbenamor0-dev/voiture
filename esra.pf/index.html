@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cars Website</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+<body>
+<header class="header">
+<div id="menu-btn" class="fas fa-bars"></div>
+<a href="#" class="logo"><span>Hayen</span> Rent</a>
+<nav class="navbar">
+<a href="#">home</a>
+<a href="#">vehicles</a>
+<a href="#">services</a>
+<a href="#">featured</a>
+<a href="#">reviews</a>
+<a href="#">contact</a>
+</nav>
+<div id="login-btn">
+<button class="btn">login</button>
+<i class="far fa-user"></i>
+</div>
+</header>
+<!-- LOGIN FORM -->
+<div class="login-form-container">
+<span class="fas fa-times" id="close-login-form"></span>
+<form>
+<h3>User Login</h3>
+<input type="email" placeholder="email" class="box">
+<input type="password" placeholder="password" class="box">
+<p>forget password? <a href="#">click here</a></p>
+<input type="submit" value="login now" class="btn">
+<p>or login with</p>
+<div class="buttons">
+<a href="#" class="btn">Google</a>
+<a href="#" class="btn">Facebook</a>
+</div>
+<p>don't have account? <a href="#">create one</a></p>
+</form>
+</div>
+<!-- HOME SECTION -->
+<section class="home" id="home">
+    <h1 class="home-parallax" data-speed="-2">find your car</h1>
+    <img class="home-parallax" data-speed="5" src="img/123.jpeg" alt="car">
+    <a href="#" class="btn home-parallax" data-speed="2">explore cars</a>
+</section>
+<script src="script.js" defer></script>
+</body>
+</html>
